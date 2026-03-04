@@ -1,0 +1,37 @@
+# Dependencies
+node_modules/
+.yarn/
+
+# Build outputs
+app/android/app/build/
+app/android/.gradle/
+*.apk
+*.aab
+target/
+
+# Anchor
+.anchor/
+test-ledger/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+.env.local
+.env.production
+
+# Metro
+*.hbc
+
+# Keys (never commit)
+*.keypair
+*.json.bak
