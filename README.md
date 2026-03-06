@@ -298,7 +298,7 @@ Instead of fighting bots, we created two arenas:
 
 ## 🎥 Demo
 
-> **[Watch the demo video →](#)**
+> **[Watch the demo video →](https://youtu.be/li0NFiW6jXo)**
 >
 > Open `prototype/sol-chess-mobile.html` in any mobile browser to try the interactive prototype immediately — no install required.
 
